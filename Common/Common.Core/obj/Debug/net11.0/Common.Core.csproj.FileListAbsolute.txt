@@ -1,0 +1,13 @@
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\bin\Debug\net11.0\Common.Core.deps.json
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\bin\Debug\net11.0\Common.Core.dll
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\bin\Debug\net11.0\Common.Core.pdb
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\Common.Core.csproj.AssemblyReference.cache
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\Common.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\Common.Core.AssemblyInfoInputs.cache
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\Common.Core.AssemblyInfo.cs
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\Common.Core.csproj.CoreCompileInputs.cache
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\Common.Core.dll
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\refint\Common.Core.dll
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\Common.Core.pdb
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\ref\Common.Core.dll
+C:\Users\nsuarez\Desktop\PROYECTOS\csharp\event-sourcing\Common\Common.Core\obj\Debug\net11.0\Common.C.4CB63A5B.Up2Date
